@@ -1,0 +1,30 @@
+# ---- SECRETS: never commit these ------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---- Python ----------------------------------------------------------------
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# ---- Node / Electron -------------------------------------------------------
+node_modules/
+frontend/dist/
+frontend/out/
+
+# ---- Build output (see backend/BUILD.md) ----------------------------------
+backend/build/
+backend/dist/
+*.spec
+
+# ---- Generated test output -------------------------------------------------
+gemini_test.wav
+*.log
+
+# ---- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

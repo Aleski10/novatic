@@ -1,0 +1,36 @@
+{
+  "name": "novatic-ui",
+  "version": "0.1.0",
+  "description": "NovaTIC — visual front-end for the iNovaTIC Centre voice assistant",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.inovatic.novatic",
+    "productName": "NovaTIC",
+    "win": {
+      "target": "nsis"
+    },
+    "extraResources": [
+      {
+        "from": "../backend/dist/novatic-backend",
+        "to": "backend",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "../backend/knowledge_base.md",
+        "to": "backend/knowledge_base.md"
+      },
+      {
+        "from": "../backend/.env",
+        "to": "backend/.env"
+      }
+    ]
+  }
+}
